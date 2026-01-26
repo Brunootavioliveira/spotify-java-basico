@@ -1,6 +1,7 @@
 import Calculo.Recomendacao;
 import model.*;
 
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Main {
@@ -82,6 +83,18 @@ public class Main {
                 "Sérgio Sacani",
                 120
         );
+
+        ArrayList<Audio> listaDeMusic = new ArrayList<>();
+        listaDeMusic.add(music1);
+        listaDeMusic.add(music2);
+        listaDeMusic.add(palestra1);
+        System.out.println(listaDeMusic.size());
+        System.out.println(listaDeMusic.get(0).getTitulo());
+        System.out.println(listaDeMusic);
+
+        for (Audio audio : listaDeMusic) {
+            System.out.println(audio);
+        }
 
         boolean escolha = true;
         int escolhaItem = 0;

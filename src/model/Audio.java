@@ -35,6 +35,30 @@ public class Audio implements Classificavel {
         return titulo;
     }
 
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public String getCriadorConteudo() {
+        return criadorConteudo;
+    }
+
+    public int getAnoLancamento() {
+        return anoLancamento;
+    }
+
+    public int getDuracaoEmMinutos() {
+        return duracaoEmMinutos;
+    }
+
+    public int getTotalReproducao() {
+        return totalReproducao;
+    }
+
+    public int getCurtidas() {
+        return curtidas;
+    }
+
     public void reproduzir() {
         totalReproducao++;
     }
@@ -46,5 +70,10 @@ public class Audio implements Classificavel {
     @Override
     public int getClassificavel() {
         return curtidas;
+    }
+
+    @Override
+    public String toString() {
+        return "Nome: " + getTitulo() + " (" + this.getAnoLancamento() + ")";
     }
 }
